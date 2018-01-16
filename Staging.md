@@ -15,7 +15,7 @@ If there are conflicts
 - git add .
 - git commit -m "merge"
 
-`git push origin master`
+`git push origin staging`
 
 # Deploy on staging env.
 
