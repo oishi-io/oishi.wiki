@@ -6,3 +6,5 @@
 [https://trello.com/oishiio](https://trello.com/oishiio)
 # Slack
 [https://sumimaseeeeen.slack.com/messages/C73MHEN04/](https://sumimaseeeeen.slack.com/messages/C73MHEN04/)
+# Front-End Checklist
+[https://frontendchecklist.io/](https://frontendchecklist.io/)
