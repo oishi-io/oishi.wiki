@@ -19,4 +19,8 @@ If there are conflicts
 
 # Deploy on staging env.
 
-`git push staging staging:master  `
+`git push staging staging:master`
+
+# Migration
+
+`heroku run rails db:migrate --remote staging`
