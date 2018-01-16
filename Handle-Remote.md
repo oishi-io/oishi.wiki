@@ -2,7 +2,7 @@
 
 `heroku git:remote -a #REMOTE_NAME`
 
-# Deploy the current branch on staging
+# Update the staging branch with current branch
 
 `git co staging`
 
@@ -16,5 +16,7 @@ If there are conflicts
 - git commit -m "merge"
 
 `git push origin master`
+
+# Deploy on staging
 
 `git push staging staging:master  `
