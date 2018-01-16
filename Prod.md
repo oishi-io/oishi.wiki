@@ -1,5 +1,7 @@
 # Get master from remote
 
+`git co master`
+
 `git pull origin master`
 
 # Deploy on prod env.
