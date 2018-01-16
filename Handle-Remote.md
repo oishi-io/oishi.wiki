@@ -5,7 +5,9 @@
 # Deploy the current branch on staging
 
 `git co staging`
+
 `git pull staging`
+
 `git merge #BRANCH_NAME_ON_GIT`
 
 If there are conflicts
