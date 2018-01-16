@@ -1,6 +1,6 @@
-# Add a remote on git
+# Add the staging remote
 
-`heroku git:remote -a #REMOTE_NAME`
+`heroku git:remote -a oishi-staging`
 
 # Update staging with current branch
 
