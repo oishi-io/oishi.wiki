@@ -21,6 +21,6 @@ If there are conflicts
 
 `git push staging staging:master`
 
-# Migration
+# Migrate
 
 `heroku run rails db:migrate --remote staging`
