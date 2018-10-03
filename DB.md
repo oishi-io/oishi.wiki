@@ -2,6 +2,6 @@
 
 Exécuter la commande suivante dans le terminal:
 
-**macOS:** `bash db/scripts/pull_db.sh`
+`bash db/scripts/pull_db.sh`
 
 **Effet:** Le script force un db:drop de la DB locale, récupère le dump (sauvegarde de la DB sur Heroku) de la prod, puis db:create et seed la nouvelle DB avec les entrées du dump.
