@@ -1,6 +1,3 @@
-# Staging
-[http://oishi-staging.herokuapp.com/](http://oishi-staging.herokuapp.com/)
-
 # Prod
 [http://www.oishi.io/](http://www.oishi.io/)
 
